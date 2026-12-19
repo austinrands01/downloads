@@ -1,24 +1,115 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Purchase IQ Windows beta download." />
-    <meta name="author" content="Austin Rands" />
-    <title>Purchase IQ | Download</title>
-    <link rel="icon" type="image/svg+xml" href="assets/brand.svg" />
-    <link href="css/styles.css" rel="stylesheet" />
-    <link href="css/custom.css" rel="stylesheet" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Purchase IQ beta download center for authorized Interstate Batteries users.">
+<title>Purchase IQ | Beta Download</title>
+<style>
+:root {
+  --green: #006b38;
+  --deep-green: #004828;
+  --red: #c82432;
+  --ink: #1d2923;
+  --muted: #53625a;
+  --surface: #f1f4f2;
+  --line: #dce5df;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface); color: var(--ink); font-family: Arial, Helvetica, sans-serif; line-height: 1.6; }
+a { color: var(--green); }
+.topbar { background: var(--deep-green); border-bottom: 5px solid var(--red); color: white; }
+.wrap { width: min(940px, calc(100% - 2.5rem)); margin-inline: auto; }
+.topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.1rem; }
+.identity { font-size: 1.13rem; font-weight: 800; letter-spacing: .03em; }
+.context { font-size: .8rem; color: #e4ede7; }
+.hero { background: linear-gradient(112deg, var(--deep-green), var(--green)); color: white; padding: 3.4rem 0 5.1rem; position: relative; overflow: hidden; }
+.hero::after { content: ""; position: absolute; width: 44%; height: 180%; top: -45%; right: -9%; transform: skewX(-26deg); border-left: 28px solid #ffffff12; background: repeating-linear-gradient(90deg, #ffffff08 0 1px, transparent 1px 30px); pointer-events: none; }
+.hero .wrap { position: relative; z-index: 1; }
+.kicker { margin: 0 0 .4rem; font-size: .76rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #d5ebdd; }
+h1 { font-size: clamp(2.7rem, 6vw, 4.35rem); line-height: 1.06; letter-spacing: -.04em; margin: .1rem 0 .4rem; }
+.subtitle { margin: 0; font-size: clamp(1rem, 2.5vw, 1.3rem); color: #e2f0e7; }
+.tagline { font-size: 1.07rem; margin-top: 1.4rem; margin-bottom: 0; }
+main.wrap { position: relative; margin-top: -2.5rem; padding-bottom: 2.8rem; }
+.card { background: white; border: 1px solid var(--line); border-radius: 14px; padding: clamp(1.25rem, 4vw, 2.25rem); box-shadow: 0 10px 34px #00482812; }
+.card + .card { margin-top: 1.1rem; }
+.release-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+.release-head h2 { margin: 0; font-size: 1.55rem; letter-spacing: -.02em; }
+.badge { display: inline-block; background: #fbecee; color: #a51c29; font-size: .72rem; font-weight: 700; border-radius: 5px; padding: .32rem .65rem; white-space: nowrap; }
+p { margin-top: .5rem; }
+.muted { color: var(--muted); }
+.details { margin: 1.45rem 0; border-block: 1px solid var(--line); display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; padding-block: 1.1rem; }
+.details dt { font-size: .75rem; color: var(--muted); }
+.details dd { margin: .18rem 0 0; font-weight: 700; }
+.download { display: flex; align-items: center; justify-content: center; gap: .65rem; text-decoration: none; background: var(--green); color: white; border: 2px solid var(--green); border-radius: 8px; min-height: 56px; font-weight: 700; padding: .85rem 1.5rem; transition: background .15s; }
+.download:hover { background: var(--deep-green); border-color: var(--deep-green); }
+.download:focus-visible { outline: 3px solid var(--red); outline-offset: 4px; }
+.small { font-size: .86rem; }
+.card h3 { margin: 0 0 .6rem; font-size: 1.06rem; }
+.features { padding: 0; margin: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: .7rem 1.6rem; }
+.features li { position: relative; padding-left: 1.5rem; }
+.features li::before { content: "✓"; color: var(--green); font-weight: 800; position: absolute; left: 0; }
+.notice { display: flex; flex-direction: column; gap: .25rem; margin-top: 1.15rem; padding: 1rem 1.2rem; border-left: 4px solid var(--red); background: #fff; border-radius: 3px 8px 8px 3px; }
+.notice p { margin: 0; }
+footer { text-align: center; padding: 1.25rem; border-top: 1px solid var(--line); font-size: .8rem; color: var(--muted); }
+@media(max-width: 540px) {
+  .topbar .wrap { flex-direction: column; align-items: flex-start; gap: .1rem; }
+  .hero { padding-top: 2.6rem; }
+  .details { grid-template-columns: 1fr 1fr; gap: .8rem; }
+  .features { grid-template-columns: 1fr; }
+  .release-head { align-items: center; }
+}
+@media(prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
 </head>
-<body class="download-page">
-    <main class="download-shell">
-        <div class="download-card">
-            <div class="download-brand"><span class="app-symbol" aria-hidden="true">PIQ</span><div><p class="app-meta mb-1">PURCHASE INVENTORY QUERY</p><h1 class="mb-0">Purchase IQ</h1></div></div>
-            <p class="download-motto">If you have to do it twice, automate it.</p>
-            <p>Desktop inventory reconciliation for authorized beta testers. Compare the required source reports, review discrepancies, and track in-transit inventory.</p>
-            <div class="release-info"><div><span>Version</span><strong>Beta 1.1</strong></div><div><span>Platform</span><strong>Windows (.exe)</strong></div><div><span>Size</span><strong>11.9 MiB</strong></div></div>
-            <a class="btn btn-primary btn-lg w-100 download-button" href="assets/PIQ%20Patch%20Beta%201.1.exe" download>Download Purchase IQ <span aria-hidden="true">↓</span></a>
-            <p class="small text-muted mt-3 mb-0">Requires the appropriate source reports. Use only on approved devices and follow your organization’s software policies. This beta is not an officially supported company application. Verify results against the source reports; contact IT if security tools block the file.</p>
-        </div>
-    </main>
-</body></html>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <div class="identity">PIQ | DOWNLOAD CENTER</div>
+    <div class="context">For Interstate Batteries beta testers</div>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Inventory reconciliation</p>
+    <h1>Purchase IQ</h1>
+    <p class="subtitle">Purchase Inventory Query</p>
+    <p class="tagline">Less time reconciling. More time resolving.</p>
+  </div>
+</section>
+<main class="wrap">
+  <section class="card" aria-labelledby="release">
+    <div class="release-head">
+      <h2 id="release">Download Purchase IQ</h2>
+      <span class="badge">BETA RELEASE</span>
+    </div>
+    <p class="muted">Compare inventory reports, identify discrepancies, and simplify your reconciliation workflow.</p>
+    <dl class="details">
+      <div><dt>Version</dt><dd>Beta 1.1</dd></div>
+      <div><dt>Platform</dt><dd>Windows (.exe)</dd></div>
+      <div><dt>File size</dt><dd>11.9 MiB</dd></div>
+    </dl>
+    <!-- Update this href, version, and file size when releasing a new build. -->
+    <a class="download" href="assets/PIQ%20Patch%20Beta%201.1.exe" download>
+      <span aria-hidden="true">↓</span> Download PIQ — Beta 1.1
+    </a>
+    <p class="small muted" style="margin: .8rem 0 0;">Use only on approved devices and follow your organization’s software policies.</p>
+  </section>
+  <section class="card" aria-labelledby="features">
+    <h3 id="features">What PIQ helps you do</h3>
+    <ul class="features">
+      <li>Reconcile inventory reports</li>
+      <li>Track in-transit inventory</li>
+      <li>Verify invoices</li>
+      <li>Review discrepancies and export results</li>
+    </ul>
+  </section>
+  <aside class="notice small" aria-label="Beta testing information">
+    <strong>Beta testing information</strong>
+    <p>Requires the appropriate source reports. Independently developed; not an officially supported Interstate Batteries application. Verify results against the original reports. If a security tool blocks the software, contact IT.</p>
+  </aside>
+</main>
+<footer>Purchase IQ · Beta software</footer>
+</body>
+</html>
