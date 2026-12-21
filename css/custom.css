@@ -123,3 +123,6 @@ section#contact .section-heading { color: white; }
     .release-info { grid-template-columns: 1fr; }
 }
 @media(prefers-reduced-motion:reduce) { *, *::before, *::after { scroll-behavior:auto !important; transition:none !important; } }
+.download + .download {
+    margin-top: 12px;
+}
