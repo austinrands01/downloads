@@ -44,6 +44,18 @@ p { margin-top: .5rem; }
 .details dd { margin: .18rem 0 0; font-weight: 700; }
 .download { display: flex; align-items: center; justify-content: center; gap: .65rem; text-decoration: none; background: var(--green); color: white; border: 2px solid var(--green); border-radius: 8px; min-height: 56px; font-weight: 700; padding: .85rem 1.5rem; transition: background .15s; }
 .download:hover { background: var(--deep-green); border-color: var(--deep-green); }
+.downloads { display: grid; gap: 14px; text-align: center; }
+.job-aid { background: white; color: var(--green); }
+.job-aid:hover { background: var(--surface); color: var(--deep-green); }
+.card > h2 { margin: 0 0 .6rem; font-size: 1.3rem; }
+.card > :last-child { margin-bottom: 0; }
+.guide { display: grid; grid-template-columns: 2fr 3fr; gap: 1.5rem; }
+.guide :is(ol, ul) { padding-left: 1.3rem; margin: 0; }
+.guide li::marker { color: var(--green); font-weight: bold; }
+.guide li + li { margin-top: .4rem; }
+details { border-top: 1px solid var(--line); padding-block: .85rem; }
+summary { font-weight: bold; color: var(--green); cursor: pointer; }
+details p { margin-bottom: 0; }
 .download:focus-visible { outline: 3px solid var(--red); outline-offset: 4px; }
 .small { font-size: .86rem; }
 .card h3 { margin: 0 0 .6rem; font-size: 1.06rem; }
@@ -57,7 +69,8 @@ footer { text-align: center; padding: 1.25rem; border-top: 1px solid var(--line)
   .topbar .wrap { flex-direction: column; align-items: flex-start; gap: .1rem; }
   .hero { padding-top: 2.6rem; }
   .details { grid-template-columns: 1fr 1fr; gap: .8rem; }
-  .features { grid-template-columns: 1fr; }
+  .features, .guide { grid-template-columns: 1fr; }
+  .download { padding-inline: .6rem; }
   .release-head { align-items: center; }
 }
 @media(prefers-reduced-motion: reduce) { * { transition: none !important; } }
@@ -91,22 +104,66 @@ footer { text-align: center; padding: 1.25rem; border-top: 1px solid var(--line)
       <div><dt>File size</dt><dd>11.9 MiB</dd></div>
     </dl>
     <!-- Update this href, version, and file size when releasing a new build. -->
-    <a class="download" href="assets/PIQ%20Patch%20Beta%201.1.exe" download>
-      <span aria-hidden="true">↓</span> Download PIQ — Beta 1.1
-    </a>
-    <a class="download" href="assets/Purchase_IQ_Job_Aid.pdf" download>
-      <span aria-hidden="true">↓</span> Download PIQ Job Aid
-    </a>
+    <div class="downloads">
+      <a class="download" href="assets/PIQ%20Patch%20Beta%201.1.exe" download>
+        <span aria-hidden="true">↓</span> Download PIQ — Beta 1.1
+      </a>
+      <a class="download job-aid" href="assets/Purchase_IQ_Job_Aid.pdf" download>
+        <span aria-hidden="true">↓</span> Download PIQ Job Aid (PDF)
+      </a>
+    </div>
     <p class="small muted" style="margin: .8rem 0 0;">Use only on approved devices and follow your organization’s software policies.</p>
   </section>
-  <section class="card" aria-labelledby="features">
-    <h3 id="features">What PIQ helps you do</h3>
+  <!-- Before publishing, verify feature coverage against Beta 1.1 and BAR's official title against the source report. -->
+  <section class="card" aria-labelledby="about">
+    <h2 id="about">About Purchase IQ (Purchase Inventory Query)</h2>
+    <p>PIQ compares the Purchases by Division report with the BAR. It automatically matches invoices, flags discrepancies, and tracks inventory in transit. This reduces manual work and helps distribution centers reconcile inventory consistently.</p>
+    <h3>Key features</h3>
     <ul class="features">
-      <li>Reconcile inventory reports</li>
-      <li>Track in-transit inventory</li>
-      <li>Verify invoices</li>
-      <li>Review discrepancies and export results</li>
+      <li>Automated purchase reconciliation</li>
+      <li>Invoice and purchase order matching</li>
+      <li>In-transit inventory tracking and aging</li>
+      <li>Identification of items received this month that were in transit last month</li>
+      <li>Unit and cost discrepancy identification</li>
+      <li>Reconciliation by vendor and product category</li>
+      <li>Exportable reconciliation reports</li>
     </ul>
+  </section>
+  <div class="card guide">
+    <section>
+      <h3>Required reports</h3>
+      <ul>
+        <li>Purchases by Division</li>
+        <li>BAR (Battery Accounting Report)</li>
+      </ul>
+    </section>
+    <section>
+      <h3>Getting started</h3>
+      <ol>
+        <li>Download PIQ and the Job Aid.</li>
+        <li>Generate both required reports.</li>
+        <li>Launch PIQ and import the reports.</li>
+        <li>Review the results and investigate discrepancies.</li>
+        <li>Export the results as needed.</li>
+      </ol>
+    </section>
+  </div>
+  <section class="card" aria-labelledby="history">
+    <h2 id="history">Version history and release notes</h2>
+    <p><strong>Beta 1.1</strong> · Current Windows release for testing report comparison, invoice verification, in-transit tracking, and exports.</p>
+    <p class="small muted">Page last updated <time datetime="2026-12-21">December 21, 2026</time></p>
+    <details>
+      <summary>System requirements</summary>
+      <p>Use an approved Windows device that can run the PIQ installer. Have both source reports available and a PDF reader or browser for the Job Aid.</p>
+    </details>
+    <details>
+      <summary>Known limitations</summary>
+      <p>PIQ relies on both source reports. Missing or incomplete entries can affect the comparison. Check discrepancies against the original reports before making inventory adjustments.</p>
+    </details>
+    <details>
+      <summary>Report a bug or submit feedback</summary>
+      <p>Reply to the person who shared the beta with you. Include your PIQ version, the steps you took, what you expected, and what happened. Remove sensitive information from any screenshots.</p>
+    </details>
   </section>
   <aside class="notice small" aria-label="Beta testing information">
     <strong>Beta testing information</strong>
