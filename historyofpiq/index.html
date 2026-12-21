@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>History of Purchase IQ | PIQ</title>
+<link rel="stylesheet" href="../css/piq.css">
+<style>
+.topbar a { color: white; text-underline-offset: .25em; }
+.timeline { list-style: none; margin: 0; padding: 0 0 0 .5rem; }
+.timeline > li { position: relative; padding: 0 0 2rem 1.8rem; border-left: 2px solid var(--line); }
+.timeline > li:last-child { padding-bottom: 0; border-color: transparent; }
+.timeline > li::before { content: ""; position: absolute; left: -9px; top: .25rem; width: 12px; height: 12px; border: 2px solid var(--green); background: white; border-radius: 50%; }
+.timeline > li:first-child::before { background: var(--green); }
+.timeline h2 { margin: .15rem 0; font-size: 1.3rem; line-height: 1.3; }
+.timeline p { margin: .4rem 0; }
+.timeline .era { color: var(--green); font-size: .8rem; font-weight: bold; margin: 0; }
+.timeline a, .card a { font-weight: bold; text-underline-offset: .2em; }
+.timeline details { margin-top: .8rem; padding-bottom: 0; }
+.timeline dl { margin-bottom: 0; }
+.timeline dt { font-weight: bold; }
+.timeline dd { margin: 0 0 .65rem; }
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a href="../index.html">← Download center</a>
+  <span class="context">For Interstate Batteries beta testers</span>
+</div></header>
+<section class="hero"><div class="wrap">
+  <p class="kicker">Project archive</p>
+  <h1>History of Purchase IQ</h1>
+  <p class="subtitle">From an Excel comparison workbook to a Windows application</p>
+</div></section>
+<main class="wrap">
+  <section class="card" aria-label="Release timeline">
+    <ol class="timeline">
+      <li>
+        <p class="era">Current release</p>
+        <h2>Purchase IQ Beta 1.1</h2>
+        <p>Use the current Windows build for beta testing. The download center includes the Job Aid and setup instructions.</p>
+        <a href="../index.html#release">Get Beta 1.1 and the Job Aid →</a>
+      </li>
+      <li>
+        <p class="era">Archived Windows release</p>
+        <h2>Purchase IQ Beta 1</h2>
+        <p>The previous Windows installer is available for comparing versions.</p>
+        <a href="Purchase_IQ_Beta_1_Setup.exe" download>Download Beta 1 (EXE, 11.9 MiB)</a>
+      </li>
+      <li>
+        <p class="era">November 1–5, 2026</p>
+        <h2>Purchase IQ v0.6–v0.9.3</h2>
+        <p>Battery IQ became Purchase IQ. Testers could load either report first, save transit notes, and sort results for review. The automated test suite grew from 35 to 73 tests.</p>
+        <details>
+          <summary>View release milestones</summary>
+          <dl>
+            <dt>v0.6–v0.6.3</dt><dd>Early deployment fixes and automatic report identification made setup easier.</dd>
+            <dt>v0.7</dt><dd>Added verification and saved notes for inventory in transit.</dd>
+            <dt>v0.8–v0.8.2</dt><dd>Improved file loading and fixed a crash when dragging and dropping reports.</dd>
+            <dt>v0.9–v0.9.3</dt><dd>Added visual markers for reviewed receipts and clickable sorting, then refined how corrections were handled.</dd>
+          </dl>
+        </details>
+      </li>
+      <li>
+        <p class="era">October 31, 2026</p>
+        <h2>Battery IQ v0.5</h2>
+        <p>This prototype includes September and October demo reports and a sample month-end workbook. Open the README inside the ZIP for instructions.</p>
+        <a href="prototype-5.zip" download>Download Battery IQ source and demos (ZIP)</a>
+      </li>
+      <li>
+        <p class="era">October 26–29, 2026</p>
+        <h2>First desktop prototypes · v0.1–v0.4</h2>
+        <p>The comparison moved from spreadsheet formulas into Python. Later builds expanded matching across divisions, added support for older Excel exports, and reorganized month-end results.</p>
+        <a href="prototype-1.zip" download>Download the original prototype and demo (ZIP)</a>
+      </li>
+      <li>
+        <p class="era">September 30–October 14, 2026</p>
+        <h2>PS BAR Reconciliation · Excel</h2>
+        <p>The first workbook compared two reports on separate tabs. Later revisions distinguished invoices from purchase orders and gave in-transit inventory its own worksheet.</p>
+        <p class="small muted">The original workbooks contain populated report sheets and are excluded from downloads.</p>
+      </li>
+    </ol>
+  </section>
+  <section class="card">
+    <h2>Project history</h2>
+    <p>Read the development notes for all 23 milestones, from the first spreadsheet through v0.9.3 and the Job Aid.</p>
+    <a href="Purchase_IQ_Project_History.pdf">Read the full project history (PDF)</a>
+  </section>
+  <aside class="notice small">
+    <strong>Archived software</strong>
+    <p>Older builds are provided for reference. Use only approved devices and verify results against the original reports. PIQ is independently developed and is not officially supported by Interstate Batteries.</p>
+  </aside>
+</main>
+<footer>Purchase IQ · Beta software</footer>
+</body>
+</html>
